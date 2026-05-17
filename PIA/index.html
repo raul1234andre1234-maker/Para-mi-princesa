@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <style>
+
+.gif-romantico{
+  width: 140px;
+
+  margin-bottom: 15px;
+
+  animation: flotar 3s ease-in-out infinite;
+
+  background: transparent !important;
+
+  border-radius: 0;
+
+  mix-blend-mode: screen;
+
+  filter: drop-shadow(0 0 10px rgba(255,255,255,0.3));
+}
+
+@keyframes flotar{
+  0%,100%{
+    transform: translateY(0px);
+  }
+
+  50%{
+    transform: translateY(-10px);
+  }
+}
+
+</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Para Ti ❤️</title>
+
+  <link rel="stylesheet" href="css/main.css">
+
+  <style>
+    .card{
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      z-index: 999;
+      width: 380px;
+      padding: 35px;
+      border-radius: 30px;
+      background: rgba(255,255,255,0.12);
+      backdrop-filter: blur(15px);
+      text-align: center;
+      color: white;
+      box-shadow:
+        0 0 25px rgba(255,255,255,0.15),
+        0 0 50px rgba(255,105,180,0.15);
+      border: 1px solid rgba(255,255,255,0.15);
+    }
+
+    .heart{
+      font-size: 60px;
+      animation: pulse 1.5s infinite;
+    }
+
+    .card h1{
+      margin: 15px 0;
+      font-size: 32px;
+    }
+
+    .card p{
+      line-height: 1.7;
+      font-size: 17px;
+    }
+
+    .card button{
+      margin-top: 20px;
+      padding: 12px 20px;
+      border: none;
+      border-radius: 12px;
+      background: #ff4d88;
+      color: white;
+      cursor: pointer;
+      font-size: 16px;
+      transition: .3s;
+    }
+
+    .card button:hover{
+      transform: scale(1.1);
+    }
+
+    .hidden-message{
+      display:none;
+      margin-top:20px;
+      color:#ffd6e7;
+      font-size:18px;
+    }
+
+    @keyframes pulse{
+      0%{transform:scale(1);}
+      50%{transform:scale(1.2);}
+      100%{transform:scale(1);}
+    }
+  </style>
+  <style>
+
+#cardContent{
+  transition: 
+    opacity 0.6s ease,
+    transform 0.6s ease,
+    filter 0.6s ease;
+}
+
+.fade-out{
+  opacity: 0;
+  transform: translateY(25px) scale(0.92);
+  filter: blur(6px);
+}
+
+.fade-in{
+  animation: notaEntra 0.8s ease forwards;
+}
+
+@keyframes notaEntra{
+  0%{
+    opacity: 0;
+    transform: translateY(-25px) scale(0.92);
+    filter: blur(6px);
+  }
+
+  60%{
+    opacity: 1;
+    transform: translateY(5px) scale(1.03);
+    filter: blur(0);
+  }
+
+  100%{
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    filter: blur(0);
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="night"></div>
+
+<div class="flowers">
+
+  <!-- FLORES PRINCIPALES -->
+
+  <div class="flower flower--1">
+    <div class="flower__leafs flower__leafs--1">
+      <div class="flower__leaf flower__leaf--1"></div>
+      <div class="flower__leaf flower__leaf--2"></div>
+      <div class="flower__leaf flower__leaf--3"></div>
+      <div class="flower__leaf flower__leaf--4"></div>
+      <div class="flower__white-circle"></div>
+
+      <div class="flower__light flower__light--1"></div>
+      <div class="flower__light flower__light--2"></div>
+      <div class="flower__light flower__light--3"></div>
+      <div class="flower__light flower__light--4"></div>
+      <div class="flower__light flower__light--5"></div>
+      <div class="flower__light flower__light--6"></div>
+      <div class="flower__light flower__light--7"></div>
+      <div class="flower__light flower__light--8"></div>
+    </div>
+
+    <div class="flower__line">
+      <div class="flower__line__leaf flower__line__leaf--1"></div>
+      <div class="flower__line__leaf flower__line__leaf--2"></div>
+      <div class="flower__line__leaf flower__line__leaf--3"></div>
+      <div class="flower__line__leaf flower__line__leaf--4"></div>
+      <div class="flower__line__leaf flower__line__leaf--5"></div>
+      <div class="flower__line__leaf flower__line__leaf--6"></div>
+    </div>
+  </div>
+
+  <div class="flower flower--2">
+    <div class="flower__leafs flower__leafs--2">
+      <div class="flower__leaf flower__leaf--1"></div>
+      <div class="flower__leaf flower__leaf--2"></div>
+      <div class="flower__leaf flower__leaf--3"></div>
+      <div class="flower__leaf flower__leaf--4"></div>
+      <div class="flower__white-circle"></div>
+
+      <div class="flower__light flower__light--1"></div>
+      <div class="flower__light flower__light--2"></div>
+      <div class="flower__light flower__light--3"></div>
+      <div class="flower__light flower__light--4"></div>
+      <div class="flower__light flower__light--5"></div>
+      <div class="flower__light flower__light--6"></div>
+      <div class="flower__light flower__light--7"></div>
+      <div class="flower__light flower__light--8"></div>
+    </div>
+
+    <div class="flower__line">
+      <div class="flower__line__leaf flower__line__leaf--1"></div>
+      <div class="flower__line__leaf flower__line__leaf--2"></div>
+      <div class="flower__line__leaf flower__line__leaf--3"></div>
+      <div class="flower__line__leaf flower__line__leaf--4"></div>
+    </div>
+  </div>
+
+  <div class="flower flower--3">
+    <div class="flower__leafs flower__leafs--3">
+      <div class="flower__leaf flower__leaf--1"></div>
+      <div class="flower__leaf flower__leaf--2"></div>
+      <div class="flower__leaf flower__leaf--3"></div>
+      <div class="flower__leaf flower__leaf--4"></div>
+      <div class="flower__white-circle"></div>
+
+      <div class="flower__light flower__light--1"></div>
+      <div class="flower__light flower__light--2"></div>
+      <div class="flower__light flower__light--3"></div>
+      <div class="flower__light flower__light--4"></div>
+      <div class="flower__light flower__light--5"></div>
+      <div class="flower__light flower__light--6"></div>
+      <div class="flower__light flower__light--7"></div>
+      <div class="flower__light flower__light--8"></div>
+    </div>
+
+    <div class="flower__line">
+      <div class="flower__line__leaf flower__line__leaf--1"></div>
+      <div class="flower__line__leaf flower__line__leaf--2"></div>
+      <div class="flower__line__leaf flower__line__leaf--3"></div>
+      <div class="flower__line__leaf flower__line__leaf--4"></div>
+    </div>
+  </div>
+
+  <!-- HOJAS Y PASTO EXTRA DEL PROYECTO ORIGINAL -->
+
+  <div class="grow-ans" style="--d: 1.2s">
+    <div class="flower__g-long">
+      <div class="flower__g-long__top"></div>
+      <div class="flower__g-long__bottom"></div>
+    </div>
+  </div>
+
+  <div class="growing-grass">
+    <div class="flower__grass flower__grass--1">
+      <div class="flower__grass--top"></div>
+      <div class="flower__grass--bottom"></div>
+      <div class="flower__grass__leaf flower__grass__leaf--1"></div>
+      <div class="flower__grass__leaf flower__grass__leaf--2"></div>
+      <div class="flower__grass__leaf flower__grass__leaf--3"></div>
+      <div class="flower__grass__leaf flower__grass__leaf--4"></div>
+      <div class="flower__grass__leaf flower__grass__leaf--5"></div>
+      <div class="flower__grass__leaf flower__grass__leaf--6"></div>
+      <div class="flower__grass__leaf flower__grass__leaf--7"></div>
+      <div class="flower__grass__leaf flower__grass__leaf--8"></div>
+      <div class="flower__grass__overlay"></div>
+    </div>
+  </div>
+
+  <div class="growing-grass">
+    <div class="flower__grass flower__grass--2">
+      <div class="flower__grass--top"></div>
+      <div class="flower__grass--bottom"></div>
+      <div class="flower__grass__leaf flower__grass__leaf--1"></div>
+      <div class="flower__grass__leaf flower__grass__leaf--2"></div>
+      <div class="flower__grass__leaf flower__grass__leaf--3"></div>
+      <div class="flower__grass__leaf flower__grass__leaf--4"></div>
+      <div class="flower__grass__leaf flower__grass__leaf--5"></div>
+      <div class="flower__grass__leaf flower__grass__leaf--6"></div>
+      <div class="flower__grass__leaf flower__grass__leaf--7"></div>
+      <div class="flower__grass__leaf flower__grass__leaf--8"></div>
+      <div class="flower__grass__overlay"></div>
+    </div>
+  </div>
+
+  <div class="grow-ans" style="--d: 2.4s">
+    <div class="flower__g-right flower__g-right--1">
+      <div class="leaf"></div>
+    </div>
+  </div>
+
+  <div class="grow-ans" style="--d: 2.8s">
+    <div class="flower__g-right flower__g-right--2">
+      <div class="leaf"></div>
+    </div>
+  </div>
+
+  <div class="grow-ans" style="--d: 2.8s">
+    <div class="flower__g-front">
+      <div class="flower__g-front__leaf-wrapper flower__g-front__leaf-wrapper--1">
+        <div class="flower__g-front__leaf"></div>
+      </div>
+      <div class="flower__g-front__leaf-wrapper flower__g-front__leaf-wrapper--2">
+        <div class="flower__g-front__leaf"></div>
+      </div>
+      <div class="flower__g-front__leaf-wrapper flower__g-front__leaf-wrapper--3">
+        <div class="flower__g-front__leaf"></div>
+      </div>
+      <div class="flower__g-front__leaf-wrapper flower__g-front__leaf-wrapper--4">
+        <div class="flower__g-front__leaf"></div>
+      </div>
+      <div class="flower__g-front__leaf-wrapper flower__g-front__leaf-wrapper--5">
+        <div class="flower__g-front__leaf"></div>
+      </div>
+      <div class="flower__g-front__leaf-wrapper flower__g-front__leaf-wrapper--6">
+        <div class="flower__g-front__leaf"></div>
+      </div>
+      <div class="flower__g-front__leaf-wrapper flower__g-front__leaf-wrapper--7">
+        <div class="flower__g-front__leaf"></div>
+      </div>
+      <div class="flower__g-front__leaf-wrapper flower__g-front__leaf-wrapper--8">
+        <div class="flower__g-front__leaf"></div>
+      </div>
+      <div class="flower__g-front__line"></div>
+    </div>
+  </div>
+
+  <div class="grow-ans" style="--d: 3.2s">
+    <div class="flower__g-fr">
+      <div class="leaf"></div>
+      <div class="flower__g-fr__leaf flower__g-fr__leaf--1"></div>
+      <div class="flower__g-fr__leaf flower__g-fr__leaf--2"></div>
+      <div class="flower__g-fr__leaf flower__g-fr__leaf--3"></div>
+      <div class="flower__g-fr__leaf flower__g-fr__leaf--4"></div>
+      <div class="flower__g-fr__leaf flower__g-fr__leaf--5"></div>
+      <div class="flower__g-fr__leaf flower__g-fr__leaf--6"></div>
+      <div class="flower__g-fr__leaf flower__g-fr__leaf--7"></div>
+      <div class="flower__g-fr__leaf flower__g-fr__leaf--8"></div>
+    </div>
+  </div>
+
+  <div class="long-g long-g--0">
+    <div class="grow-ans" style="--d: 3s"><div class="leaf leaf--0"></div></div>
+    <div class="grow-ans" style="--d: 2.2s"><div class="leaf leaf--1"></div></div>
+    <div class="grow-ans" style="--d: 3.4s"><div class="leaf leaf--2"></div></div>
+    <div class="grow-ans" style="--d: 3.6s"><div class="leaf leaf--3"></div></div>
+  </div>
+
+  <div class="long-g long-g--1">
+    <div class="grow-ans" style="--d: 3.6s"><div class="leaf leaf--0"></div></div>
+    <div class="grow-ans" style="--d: 3.8s"><div class="leaf leaf--1"></div></div>
+    <div class="grow-ans" style="--d: 4s"><div class="leaf leaf--2"></div></div>
+    <div class="grow-ans" style="--d: 4.2s"><div class="leaf leaf--3"></div></div>
+  </div>
+
+  <div class="long-g long-g--2">
+    <div class="grow-ans" style="--d: 4s"><div class="leaf leaf--0"></div></div>
+    <div class="grow-ans" style="--d: 4.2s"><div class="leaf leaf--1"></div></div>
+    <div class="grow-ans" style="--d: 4.4s"><div class="leaf leaf--2"></div></div>
+    <div class="grow-ans" style="--d: 4.6s"><div class="leaf leaf--3"></div></div>
+  </div>
+
+  <div class="long-g long-g--3">
+    <div class="grow-ans" style="--d: 4s"><div class="leaf leaf--0"></div></div>
+    <div class="grow-ans" style="--d: 4.2s"><div class="leaf leaf--1"></div></div>
+    <div class="grow-ans" style="--d: 3s"><div class="leaf leaf--2"></div></div>
+    <div class="grow-ans" style="--d: 3.6s"><div class="leaf leaf--3"></div></div>
+  </div>
+
+  <div class="long-g long-g--4">
+    <div class="grow-ans" style="--d: 4s"><div class="leaf leaf--0"></div></div>
+    <div class="grow-ans" style="--d: 4.2s"><div class="leaf leaf--1"></div></div>
+    <div class="grow-ans" style="--d: 3s"><div class="leaf leaf--2"></div></div>
+    <div class="grow-ans" style="--d: 3.6s"><div class="leaf leaf--3"></div></div>
+  </div>
+
+  <div class="long-g long-g--5">
+    <div class="grow-ans" style="--d: 4s"><div class="leaf leaf--0"></div></div>
+    <div class="grow-ans" style="--d: 4.2s"><div class="leaf leaf--1"></div></div>
+    <div class="grow-ans" style="--d: 3s"><div class="leaf leaf--2"></div></div>
+    <div class="grow-ans" style="--d: 3.6s"><div class="leaf leaf--3"></div></div>
+  </div>
+
+  <div class="long-g long-g--6">
+    <div class="grow-ans" style="--d: 4.2s"><div class="leaf leaf--0"></div></div>
+    <div class="grow-ans" style="--d: 4.4s"><div class="leaf leaf--1"></div></div>
+    <div class="grow-ans" style="--d: 4.6s"><div class="leaf leaf--2"></div></div>
+    <div class="grow-ans" style="--d: 4.8s"><div class="leaf leaf--3"></div></div>
+  </div>
+
+  <div class="long-g long-g--7">
+    <div class="grow-ans" style="--d: 3s"><div class="leaf leaf--0"></div></div>
+    <div class="grow-ans" style="--d: 3.2s"><div class="leaf leaf--1"></div></div>
+    <div class="grow-ans" style="--d: 3.5s"><div class="leaf leaf--2"></div></div>
+    <div class="grow-ans" style="--d: 3.6s"><div class="leaf leaf--3"></div></div>
+  </div>
+
+</div>
+
+<!-- CUADRO ROMÁNTICO -->
+
+<div class="card" id="card">
+
+  <div id="cardContent">
+    <img src="img/gifamor.gif" class="gif-romantico">
+
+    <h1>Hola mi niña hermosa 💗</h1>
+
+    <p>
+      Sé que ayer tuve un error de mi parte y no quería herirte, ni mucho menos hacerte sentir que no me importas.
+      Tú eres muy importante para mí y siempre trato de demostrártelo.
+      Quiero enmendar mi error, por eso hice este pequeño detalle para decirte lo que siento por ti.
+      Como siempre te digo: te amo muchísimo más de lo que puedas imaginar 💗
+    </p>
+
+    <button onclick="cambiarNota()">
+      Presióname 🌷
+    </button>
+  </div>
+
+</div>
+
+<script>
+function animarCambio(nuevoContenido){
+  const cardContent = document.getElementById("cardContent");
+
+  cardContent.classList.add("fade-out");
+
+  setTimeout(() => {
+    cardContent.innerHTML = nuevoContenido;
+
+    cardContent.classList.remove("fade-out");
+    cardContent.classList.remove("fade-in");
+
+    void cardContent.offsetWidth;
+
+    cardContent.classList.add("fade-in");
+  }, 650);
+}
+
+function cambiarNota(){
+  animarCambio(`
+    <div class="heart">👸🏼</div>
+
+    <h1>Mi princesita...</h1>
+
+    <p>
+      Tal vez no soy perfecto, pero de verdad quiero mejorar por nosotros.
+      Perdón si alguna vez te hice sentir mal.
+      Nunca será mi intención lastimarte; solo quiero hacerte feliz y compartir momentos bonitos contigo.
+    </p>
+
+    <p>
+      Tú eres alguien muy especial para mí.
+      Quiero cuidarte, escucharte y hacerte sentir amada de todas las formas posibles.
+    </p>
+
+    <button onclick="ultimaNota()">
+      Siguiente ❤️
+    </button>
+  `);
+}
+
+function ultimaNota(){
+  animarCambio(`
+    <div class="heart">🌷</div>
+
+    <h1>Te amo...</h1>
+
+    <p>
+      Aunque me equivoque, quiero aprender a amarte mejor.
+      No quiero que te vayas a dormir pensando que no te amo o que no me importas.
+      Eres lo más importante para mí y quiero que siempre lo sepas.
+    </p>
+
+    <p>
+      Gracias por existir en mi vida.
+      Te amo muchísimo ❤️
+    </p>
+
+    <button onclick="preguntaFinal()">
+      CIERTO una ultima cosita 😓
+    </button>
+  `);
+}
+
+function preguntaFinal(){
+  animarCambio(`
+    <div class="heart">😓💗</div>
+
+    <h1>¿Me perdonas?</h1>
+
+    <p>
+      Prometo seguir mejorando por ti, por mí y por lo que construimos juntos.
+    </p>
+
+    <div class="botones-finales">
+      <button onclick="respuestaSi()">Sí 💗</button>
+      <button id="btnNo" onmouseover="moverNo()">No</button>
+    </div>
+  `);
+}
+
+function moverNo(){
+  const btnNo = document.getElementById("btnNo");
+
+  const x = Math.random() * 180 - 90;
+  const y = Math.random() * 120 - 60;
+
+  btnNo.style.transform = `translate(${x}px, ${y}px)`;
+}
+
+function respuestaSi(){
+  animarCambio(`
+    <img src="img/giffinal.gif" class="gif-romantico">
+
+    <h1>Sabía que dirias que sí</h1>
+
+    <p>
+      Gracias mi amor JAJAJAJAJ yo gano esta vez.
+      Te amo muchísimo ❤️
+    </p>
+  `);
+}
+</script>
+
+<div class="hearts">
+  <span>❤</span>
+  <span>❤</span>
+  <span>❤</span>
+  <span>❤</span>
+  <span>❤</span>
+  <span>❤</span>
+  <span>❤</span>
+  <span>❤</span>
+  <span>❤</span>
+  <span>❤</span>
+</div>
+
+</body>
+</html>
